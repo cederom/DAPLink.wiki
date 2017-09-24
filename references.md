@@ -8,3 +8,7 @@
 * [SCSI article on Wikipedia](https://en.wikipedia.org/wiki/SCSI)
 * [SCSI Commands Reference Manual - Seagate](http://www.seagate.com/staticfiles/support/disc/manuals/scsi/100293068a.pdf)
 * [SCSI Specifications at T10 Technical Committee](http://www.t10.org)
+* [USB Attached SCSI Protocol (UASP) v1.0 and Adopters Agreement at USB.ORG](http://www.usb.org/developers/docs/devclass_docs/uasp_1_0.zip)
+* [USB Device Class Specifications](http://www.usb.org/developers/docs/devclass_docs/)
+
+
