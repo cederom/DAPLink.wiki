@@ -1,6 +1,7 @@
 # References
 
 ## Standards
+* [CMSIS-DAP Description](http://www.keil.com/pack/doc/CMSIS/DAP/html/)
 * [FAT (File Association Table) article on Wikipedia](https://en.wikipedia.org/wiki/File_Allocation_Table)
 * [Design of FAT (File Association Table) article on Wikipedia](https://en.wikipedia.org/wiki/Design_of_the_FAT_file_system)
 * [FAT Specification (ISO/IEC 9293:1994, Commercial)](https://www.iso.org/standard/21273.html)
