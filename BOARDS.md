@@ -12,3 +12,5 @@
 | STM | xDOT-L151 | `*` | HARDWARE |
 | Toshiba | `*` | `*` | SOFTWATE + HARDWARE_PRE_INIT |
 | Wiznet | `*` | `*` | QUIRK <- TODO MIXED TO BE CLEANED OUT |
+
+Full board list with ID: https://github.com/ARMmbed/DAPLink/blob/master/test/info.py
